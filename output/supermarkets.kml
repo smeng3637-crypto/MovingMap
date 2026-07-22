@@ -1,0 +1,405 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2" xmlns:gx="http://www.google.com/kml/ext/2.2">
+    <Document id="1">
+        <Placemark id="3">
+            <name>スーパーアルプス</name>
+            <description>住所：スーパーアルプス, 鍛冶谷相模原線, Chuo Ward, Sagamihara, Tanashioda 3-chome 252-0245, Japan
+距離：787m</description>
+            <Point id="2">
+                <coordinates>139.3513754,35.5331999,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="5">
+            <name>なかや相模原</name>
+            <description>住所：なかや相模原, 相模原茅ヶ崎線, Minami Ward, Sagamihara, Kamimizo 252-0336, Japan
+距離：973m</description>
+            <Point id="4">
+                <coordinates>139.3694198,35.5338061,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="7">
+            <name>三和</name>
+            <description>住所：三和, 相模原茅ヶ崎線, Chuo Ward, Sagamihara, Kamimizo 252-0336, Japan
+距離：1216m</description>
+            <Point id="6">
+                <coordinates>139.36063871169523,35.547239273128675,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="9">
+            <name>sanwa</name>
+            <description>住所：sanwa, 丸崎橋, Chuo Ward, Sagamihara, Yokodai 1-chome 252-0226, Japan
+距離：1640m</description>
+            <Point id="8">
+                <coordinates>139.36489739719332,35.55036469153752,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="11">
+            <name>スーパー三和 麻溝店</name>
+            <description>住所：Sanwa, 下中丸橋, Minami Ward, Sagamihara, Shimomizo 252-0335, Japan
+距離：1722m</description>
+            <Point id="10">
+                <coordinates>139.3764724,35.5299966,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="13">
+            <name>スーパーアルプス</name>
+            <description>住所：Super Alps, 芝溝街道, Chuo Ward, Sagamihara, Yokodai 2-chome 252-0226, Japan
+距離：2515m</description>
+            <Point id="12">
+                <coordinates>139.3692277,35.557468,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="15">
+            <name>グルメシティ光が丘店</name>
+            <description>住所：グルメシティ光が丘店, 相武台相模原線, Chuo Ward, Sagamihara, Hikarigaoka 2-chome 252-0227, Japan
+距離：2528m</description>
+            <Point id="14">
+                <coordinates>139.37734197015547,35.55360973901813,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="17">
+            <name>ヤオコー</name>
+            <description>住所：Yaoko, 相武台相模原線, Chuo Ward, Sagamihara, Hikarigaoka 2-chome 252-0227, Japan
+距離：2604m</description>
+            <Point id="16">
+                <coordinates>139.376089015697,35.555296761330204,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="19">
+            <name>スーパーALPS 愛川店</name>
+            <description>住所：スーパーALPS 愛川店, Ken-O Expressway, Sumida, Aikawa, Kasugadai 3-chome 243-0302, Japan
+距離：2676m</description>
+            <Point id="18">
+                <coordinates>139.3299631,35.5328094,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="21">
+            <name>ヨークマート</name>
+            <description>住所：YorkMart, 鍛冶谷相模原線, Chuo Ward, Sagamihara, Tana 252-0246, Japan
+距離：2758m</description>
+            <Point id="20">
+                <coordinates>139.3351507,35.5516188,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="23">
+            <name>ヨークマート</name>
+            <description>住所：YorkMart, 鍛冶谷相模原線, Chuo Ward, Sagamihara, Tana 252-0246, Japan
+距離：2759m</description>
+            <Point id="22">
+                <coordinates>139.33516770361567,35.551640785532605,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="25">
+            <name>いなげや</name>
+            <description>住所：いなげや, 春日通り, Aikawa, Kasugadai 5-chome 243-0302, Japan
+距離：2761m</description>
+            <Point id="24">
+                <coordinates>139.3302783,35.528467,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="27">
+            <name>オーケーストア</name>
+            <description>住所：OK Store, 芝溝街道, Chuo Ward, Sagamihara, Aioi 3-chome 252-0229, Japan
+距離：2887m</description>
+            <Point id="26">
+                <coordinates>139.3750154325624,35.558905008510365,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="29">
+            <name>業務スーパー</name>
+            <description>住所：業務スーパー, 横山歩道橋, Chuo Ward, Sagamihara, Yokoyama 6-chome 252-0238, Japan
+距離：2911m</description>
+            <Point id="28">
+                <coordinates>139.3669342,35.5618035,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="31">
+            <name>マルエツ　中津店</name>
+            <description>住所：マルエツ　中津店, 相模原大磯線, Nakatsu, Aikawa, 243-0303, Japan
+距離：3043m</description>
+            <Point id="30">
+                <coordinates>139.3382459167446,35.51489262001117,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="33">
+            <name>マルエツ愛川店</name>
+            <description>住所：マルエツ愛川店, 相模原大磯線, Nakatsu, Aikawa, 坂本 243-0303, Japan
+距離：3061m</description>
+            <Point id="32">
+                <coordinates>139.3381775,35.5147353,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="35">
+            <name>業務スーパー</name>
+            <description>住所：Gyomu Super, 相模原大磯線, Nakatsu, Aikawa, Kasugadai 2-chome 243-0302, Japan
+距離：3120m</description>
+            <Point id="34">
+                <coordinates>139.3314571644895,35.519664119428214,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="37">
+            <name>Pallete! 4号店</name>
+            <description>住所：Pallete! 4号店, 西外通り, Nakatsu, Aikawa, 桜台 243-0303, Japan
+距離：3228m</description>
+            <Point id="36">
+                <coordinates>139.340911,35.511368,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="39">
+            <name>コープ</name>
+            <description>住所：コープ, 銀河西通り, Chuo Ward, Sagamihara, Yaei 2-chome 252-0229, Japan
+距離：3244m</description>
+            <Point id="38">
+                <coordinates>139.3850956,35.5564771,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="41">
+            <name>クリエイトSD</name>
+            <description>住所：クリエイトSD, 相模原大磯線, Nakatsu, Aikawa, 坂本 243-0303, Japan
+距離：3267m</description>
+            <Point id="40">
+                <coordinates>139.3379664,35.5125327,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="43">
+            <name>コープ</name>
+            <description>住所：CO・OP, 相模原大磯線, Nakatsu, Aikawa, 坂本 243-0303, Japan
+距離：3304m</description>
+            <Point id="42">
+                <coordinates>139.3379631,35.5121289,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="45">
+            <name>JAグループ神奈川 ベジたべーな 相模原</name>
+            <description>住所：JAグループ神奈川 ベジたべーな 相模原, Ginga Higashi St., Chuo Ward, Sagamihara, Matsugaoka 1-chome 252-0222, Japan
+距離：3310m</description>
+            <Point id="44">
+                <coordinates>139.3912542,35.5505537,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="47">
+            <name>相鉄ローゼン</name>
+            <description>住所：相鉄ローゼン, 横山第二歩道橋, Chuo Ward, Sagamihara, Yokoyama 4-chome 252-0242, Japan
+距離：3350m</description>
+            <Point id="46">
+                <coordinates>139.36033242419796,35.5665279332533,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="49">
+            <name>関根商店</name>
+            <description>住所：関根商店, 厚木愛川津久井線, Sumida, Aikawa, Kasugadai 2-chome 243-0302, Japan
+距離：3518m</description>
+            <Point id="48">
+                <coordinates>139.3219369,35.5274026,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="51">
+            <name>ベジたべーなmini</name>
+            <description>住所：ベジたべーなmini, １０, Chuo Ward, Sagamihara, Chuo 6-chome 252-0239, Japan
+距離：3629m</description>
+            <Point id="50">
+                <coordinates>139.3706668,35.567671,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="53">
+            <name>ヨークマート (YorkMart)</name>
+            <description>住所：YorkMart, 富士見11号, Chuo Ward, Sagamihara, Fujimi 5-chome 252-0236, Japan
+距離：3705m</description>
+            <Point id="52">
+                <coordinates>139.3768684,35.5664365,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="55">
+            <name>フレサ</name>
+            <description>住所：フレサ, 相模原茅ヶ崎線, Minami Ward, Sagamihara, Isobe 252-0327, Japan
+距離：3796m</description>
+            <Point id="54">
+                <coordinates>139.385944,35.5100597,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="57">
+            <name>ファミリーショップおおつか</name>
+            <description>住所：ファミリーショップおおつか, 厚木愛川津久井線, Nakatsu, Atsugi, 坂本 243-0206, Japan
+距離：3797m</description>
+            <Point id="56">
+                <coordinates>139.3576992,35.5021409,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="59">
+            <name>スーパー三和</name>
+            <description>住所：スーパー三和, 富士見27号, Chuo Ward, Sagamihara, Fujimi 5-chome 252-0236, Japan
+距離：3803m</description>
+            <Point id="58">
+                <coordinates>139.3742476,35.5683229,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="61">
+            <name>Big-A</name>
+            <description>住所：Big-A, あじさい通り, Chuo Ward, Sagamihara, Seishin 6-chome 252-0253, Japan
+距離：3924m</description>
+            <Point id="60">
+                <coordinates>139.35945967906756,35.57171250491136,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="63">
+            <name>オーケーストア</name>
+            <description>住所：OK Store, National Highway Route 129, Chuo Ward, Sagamihara, 252-0241, Japan
+距離：3999m</description>
+            <Point id="62">
+                <coordinates>139.34963788988895,35.57154609904116,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="65">
+            <name>エスパティオ下川入店</name>
+            <description>住所：エスパティオ下川入店, 厚木愛川津久井線, Nakatsu, Atsugi, 坂本 243-0206, Japan
+距離：4037m</description>
+            <Point id="64">
+                <coordinates>139.3565185,35.5000254,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="67">
+            <name>ヨコカンC&amp;C</name>
+            <description>住所：ヨコカンC&amp;C, 相模原立川線, Chuo Ward, Sagamihara, Chuo 4-chome 252-0216, Japan
+距離：4071m</description>
+            <Point id="66">
+                <coordinates>139.36495031017128,35.572729391792585,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="69">
+            <name>オーケーストア</name>
+            <description>住所：OK Store, Tokyo Kanjo, Chuo Ward, Sagamihara, Kyowa 4-chome 229-0032, Japan
+距離：4285m</description>
+            <Point id="68">
+                <coordinates>139.3717127,35.573576200000005,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="71">
+            <name>スーパー三和</name>
+            <description>住所：スーパー三和, 相模原立川線, Chuo Ward, Sagamihara, Chuo 1-chome 252-0216, Japan
+距離：4305m</description>
+            <Point id="70">
+                <coordinates>139.3665773,35.5746698,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="73">
+            <name>ヤオコー</name>
+            <description>住所：Yaoko, 築山スロープ, Chuo Ward, Sagamihara, Kanumadai 2-chome 252-0233, Japan
+距離：4506m</description>
+            <Point id="72">
+                <coordinates>139.39023573803973,35.56803591596314,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="75">
+            <name>ヤオコー</name>
+            <description>住所：Yaoko, あじさい通り, Chuo Ward, Sagamihara, Shimokuzawa 252-0254, Japan
+距離：4520m</description>
+            <Point id="74">
+                <coordinates>139.3466609,35.5757887,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="77">
+            <name>Coop</name>
+            <description>住所：Coop, 水道みち緑道, Minami Ward, Sagamihara, Asamizodai 8-chome 252-0315, Japan
+距離：4526m</description>
+            <Point id="76">
+                <coordinates>139.4070141,35.5247956,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="79">
+            <name>名称なし</name>
+            <description>住所：相模原愛川線, Sumida, Aikawa, Ozoko 243-0301, Japan
+距離：4531m</description>
+            <Point id="78">
+                <coordinates>139.3115409,35.5239735,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="81">
+            <name>Big-A</name>
+            <description>住所：Big-A, Tokyo Kanjo, Chuo Ward, Sagamihara, Kyowa 4-chome 252-0233, Japan
+距離：4632m</description>
+            <Point id="80">
+                <coordinates>139.3971652344257,35.56423454229008,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="83">
+            <name>トップ</name>
+            <description>住所：Top, 相武台相模原線, Minami Ward, Sagamihara, Sagamidai 6-chome 252-0321, Japan
+距離：4659m</description>
+            <Point id="82">
+                <coordinates>139.4065773,35.5202047,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="85">
+            <name>フードワン (Food One)</name>
+            <description>住所：Food One, 3rd Street, Chuo Ward, Sagamihara, Sagamihara 4-chome 252-0232, Japan
+距離：4700m</description>
+            <Point id="84">
+                <coordinates>139.38393774999997,35.5735546,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="87">
+            <name>イオンフードスタイル</name>
+            <description>住所：イオンフードスタイル, さがみ夢大通り, Chuo Ward, Sagamihara, Sagamihara 3-chome 252-0231, Japan
+距離：4708m</description>
+            <Point id="86">
+                <coordinates>139.369228,35.5779784,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="89">
+            <name>まいばすけっと</name>
+            <description>住所：My Basket, さんはぜ通り, Chuo Ward, Sagamihara, Sagamihara 4-chome 252-0231, Japan
+距離：4819m</description>
+            <Point id="88">
+                <coordinates>139.3726051,35.5783668,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="91">
+            <name>フードワン</name>
+            <description>住所：フードワン, Tokyo Kanjo, Minami Ward, Sagamihara, Onodai 2-chome 252-0203, Japan
+距離：4820m</description>
+            <Point id="90">
+                <coordinates>139.407242,35.554855,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="93">
+            <name>いなげや</name>
+            <description>住所：Inageya, 厚木城山線, Midori Ward, Sagamihara, Shimokuzawa 252-0134, Japan
+距離：4826m</description>
+            <Point id="92">
+                <coordinates>139.33681351636383,35.57582278637289,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="95">
+            <name>角上魚類</name>
+            <description>住所：角上魚類, Tokyo Kanjo, Chuo Ward, Sagamihara, Seishin 5-chome 252-0253, Japan
+距離：4828m</description>
+            <Point id="94">
+                <coordinates>139.3551548,35.5797371,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="97">
+            <name>まいばすけっと</name>
+            <description>住所：My Basket, 10, Chuo Ward, Sagamihara, Kanumadai 1-chome 252-0233, Japan
+距離：4833m</description>
+            <Point id="96">
+                <coordinates>139.396314,35.5675712,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="99">
+            <name>宮下商店</name>
+            <description>住所：宮下商店, 相模原愛川線, Sumida, Aikawa, Ozoko 243-0301, Japan
+距離：4853m</description>
+            <Point id="98">
+                <coordinates>139.3065768,35.5282181,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="101">
+            <name>まいばすけっと</name>
+            <description>住所：My Basket, オーロラデッキ, Chuo Ward, Sagamihara, Kanumadai 1-chome 252-0233, Japan
+距離：4912m</description>
+            <Point id="100">
+                <coordinates>139.3961608,35.5686766,0.0</coordinates>
+            </Point>
+        </Placemark>
+    </Document>
+</kml>

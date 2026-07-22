@@ -1,0 +1,356 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2" xmlns:gx="http://www.google.com/kml/ext/2.2">
+    <Document id="213">
+        <name>小学校</name>
+        <Placemark id="215">
+            <name>神奈川県立上溝南高等学校</name>
+            <description>神奈川県立上溝南高等学校, Chuo Ward, Sagamihara, Kamimizo 252-0243, Japan</description>
+            <Point id="214">
+                <coordinates>139.36264648972917,35.54128246024337,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="217">
+            <name>相模原市立夢の丘小学校</name>
+            <description>相模原市立夢の丘小学校, 2, Minami Ward, Sagamihara, Taima 252-0336, Japan</description>
+            <Point id="216">
+                <coordinates>139.36702796956044,35.532540277880166,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="219">
+            <name>相模原市立上溝南小学校</name>
+            <description>相模原市立上溝南小学校, 1, Chuo Ward, Sagamihara, Kamimizo 252-0226, Japan</description>
+            <Point id="218">
+                <coordinates>139.36694807265033,35.54232080828307,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="221">
+            <name>光明学園相模原高等学校</name>
+            <description>光明学園相模原高等学校, 相模原町田線, Minami Ward, Sagamihara, Taima 252-0336, Japan</description>
+            <Point id="220">
+                <coordinates>139.3692017720659,35.52979684793669,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="223">
+            <name>神奈川県立相模原支援学校</name>
+            <description>神奈川県立相模原支援学校, Minami Ward, Sagamihara, Taima 252-0336, Japan</description>
+            <Point id="222">
+                <coordinates>139.37132316391038,35.53062689818207,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="225">
+            <name>相模原市立上溝南中学校</name>
+            <description>相模原市立上溝南中学校, 2, Chuo Ward, Sagamihara, Kamimizo 252-0243, Japan</description>
+            <Point id="224">
+                <coordinates>139.35706260406425,35.54843498793693,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="227">
+            <name>相模原市立新宿小学校</name>
+            <description>相模原市立新宿小学校, Chuo Ward, Sagamihara, Tana 252-0244, Japan</description>
+            <Point id="226">
+                <coordinates>139.3510949863522,35.551306202276436,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="229">
+            <name>相模原市立麻溝小学校</name>
+            <description>相模原市立麻溝小学校, Minami Ward, Sagamihara, Shimomizo 252-0335, Japan</description>
+            <Point id="228">
+                <coordinates>139.37588531607562,35.52674584840786,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="231">
+            <name>神奈川県立相模田名高等学校</name>
+            <description>神奈川県立相模田名高等学校, 1, Chuo Ward, Sagamihara, Tana 252-0244, Japan</description>
+            <Point id="230">
+                <coordinates>139.34587594225596,35.549192654104054,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="233">
+            <name>相模原市立上溝小学校</name>
+            <description>相模原市立上溝小学校, 1, Chuo Ward, Sagamihara, Kamimizo 7-chome 252-0243, Japan</description>
+            <Point id="232">
+                <coordinates>139.3606370059762,35.55488804229794,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="235">
+            <name>神奈川県立上溝高等学校</name>
+            <description>神奈川県立上溝高等学校, 1, Chuo Ward, Sagamihara, Kamimizo 6-chome 252-0243, Japan</description>
+            <Point id="234">
+                <coordinates>139.35548804040667,35.555935748689414,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="237">
+            <name>相模原市立陽光台小学校</name>
+            <description>相模原市立陽光台小学校, 1, Chuo Ward, Sagamihara, Yokodai 1-chome 252-0226, Japan</description>
+            <Point id="236">
+                <coordinates>139.36885372374275,35.554524148334686,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="239">
+            <name>相模原市立田名小学校</name>
+            <description>相模原市立田名小学校, 1, Chuo Ward, Sagamihara, Tana 252-0244, Japan</description>
+            <Point id="238">
+                <coordinates>139.3367735736901,35.54882114822414,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="241">
+            <name>相模原市立緑が丘中学校</name>
+            <description>相模原市立緑が丘中学校, 1, Chuo Ward, Sagamihara, Midorigaoka 1-chome 252-0225, Japan</description>
+            <Point id="240">
+                <coordinates>139.3829043170677,35.5474214087112,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="243">
+            <name>相模原市立田名中学校</name>
+            <description>相模原市立田名中学校, 1, Chuo Ward, Sagamihara, Tana 252-0244, Japan</description>
+            <Point id="242">
+                <coordinates>139.33813188903815,35.550656741651935,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="245">
+            <name>相模原市立光が丘小学校</name>
+            <description>相模原市立光が丘小学校, 1, Chuo Ward, Sagamihara, Hikarigaoka 2-chome 252-0227, Japan</description>
+            <Point id="244">
+                <coordinates>139.37701550328688,35.55450158205263,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="247">
+            <name>相模原市立上溝中学校</name>
+            <description>相模原市立上溝中学校, 54, Chuo Ward, Sagamihara, Yokoyama 5-chome 252-0242, Japan</description>
+            <Point id="246">
+                <coordinates>139.36311510321394,35.56012493863182,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="249">
+            <name>愛川町立菅原小学校</name>
+            <description>愛川町立菅原小学校, Nakatsu, Aikawa, 243-0303, Japan</description>
+            <Point id="248">
+                <coordinates>139.33478369129406,35.52112661995058,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="251">
+            <name>相模原市立星が丘小学校</name>
+            <description>相模原市立星が丘小学校, 6, Chuo Ward, Sagamihara, Hoshigaoka 3-chome 252-0238, Japan</description>
+            <Point id="250">
+                <coordinates>139.37081123285796,35.559918091069996,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="253">
+            <name>厚木市立上依知小学校</name>
+            <description>厚木市立上依知小学校, Atsugi, 243-0801, Japan</description>
+            <Point id="252">
+                <coordinates>139.36374194357646,35.51097934392387,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="255">
+            <name>愛川町立中津第二小学校</name>
+            <description>愛川町立中津第二小学校, 1, Nakatsu, Aikawa, Kasugadai 2-chome 243-0302, Japan</description>
+            <Point id="254">
+                <coordinates>139.3298286311059,35.52435615189875,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="257">
+            <name>相模原市立田名北小学校</name>
+            <description>相模原市立田名北小学校, 1, Chuo Ward, Sagamihara, Tana 252-0244, Japan</description>
+            <Point id="256">
+                <coordinates>139.33493344501602,35.55516261232995,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="259">
+            <name>相模原市立並木小学校</name>
+            <description>相模原市立並木小学校, 1, Chuo Ward, Sagamihara, Namiki 2-chome 252-0228, Japan</description>
+            <Point id="258">
+                <coordinates>139.38061246923746,35.557518567504886,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="261">
+            <name>学林館</name>
+            <description>学林館, 相模原大磯線, Nakatsu, Aikawa, 243-0303, Japan</description>
+            <Point id="260">
+                <coordinates>139.3332111,35.5180868,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="263">
+            <name>愛川町立愛川東中学校</name>
+            <description>愛川町立愛川東中学校, Nakatsu, Aikawa, 243-0303, Japan</description>
+            <Point id="262">
+                <coordinates>139.32879555165,35.52329702778644,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="265">
+            <name>愛川町立愛川中原中学校</name>
+            <description>愛川町立愛川中原中学校, Sumida, Aikawa, 243-0301, Japan</description>
+            <Point id="264">
+                <coordinates>139.32590562587887,35.52927603232641,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="267">
+            <name>秀英予備校 小・中学部</name>
+            <description>秀英予備校 小・中学部, 相模原大磯線, Nakatsu, Aikawa, 坂本 243-0303, Japan</description>
+            <Point id="266">
+                <coordinates>139.3375637,35.5140695,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="269">
+            <name>子供英会話ペッピーキッズクラブ</name>
+            <description>子供英会話ペッピーキッズクラブ, 相模原大磯線, Nakatsu, Aikawa, Kasugadai 2-chome 243-0302, Japan</description>
+            <Point id="268">
+                <coordinates>139.3307802,35.5195824,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="271">
+            <name>明光義塾 愛川教室</name>
+            <description>明光義塾 愛川教室, 相模原大磯線, Nakatsu, Aikawa, 243-0303, Japan</description>
+            <Point id="270">
+                <coordinates>139.3359081,35.5145826,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="273">
+            <name>和泉短期大学</name>
+            <description>和泉短期大学, Ginga Higashi St., Chuo Ward, Sagamihara, Matsugaoka 1-chome 252-0222, Japan</description>
+            <Point id="272">
+                <coordinates>139.38937470765376,35.55140850380583,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="275">
+            <name>厚木市立藤塚中学校</name>
+            <description>厚木市立藤塚中学校, 1丁目通り, Atsugi, 藤塚 243-0801, Japan</description>
+            <Point id="274">
+                <coordinates>139.35654613480804,35.50748581866246,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="277">
+            <name>関塾 愛川中津校</name>
+            <description>関塾 愛川中津校, 相模原大磯線, Nakatsu, Aikawa, 243-0303, Japan</description>
+            <Point id="276">
+                <coordinates>139.3359436,35.5144543,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="279">
+            <name>和泉短期大学</name>
+            <description>和泉短期大学, Ginga Higashi St., Chuo Ward, Sagamihara, Matsugaoka 1-chome 252-0222, Japan</description>
+            <Point id="278">
+                <coordinates>139.39025753690808,35.5510558998121,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="281">
+            <name>まなび舎アブニール</name>
+            <description>まなび舎アブニール, 相模原大磯線, Nakatsu, Aikawa, Kasugadai 2-chome 243-0302, Japan</description>
+            <Point id="280">
+                <coordinates>139.3278275,35.5219084,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="283">
+            <name>相模原市立横山小学校</name>
+            <description>相模原市立横山小学校, 1, Chuo Ward, Sagamihara, Yokoyamadai 2-chome 252-0241, Japan</description>
+            <Point id="282">
+                <coordinates>139.35516007143528,35.5657926939553,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="285">
+            <name>和泉短期大学</name>
+            <description>和泉短期大学, Ginga Higashi St., Chuo Ward, Sagamihara, Matsugaoka 1-chome 252-0222, Japan</description>
+            <Point id="284">
+                <coordinates>139.39020403342786,35.55188041939633,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="287">
+            <name>相模原市立相陽中学校</name>
+            <description>相模原市立相陽中学校, Minami Ward, Sagamihara, Isobe 252-0327, Japan</description>
+            <Point id="286">
+                <coordinates>139.38561189259636,35.51554613518061,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="289">
+            <name>相模原市立弥栄中学校</name>
+            <description>Yaei Junior High School, 7, Chuo Ward, Sagamihara, Yaei 3-chome 252-0229, Japan</description>
+            <Point id="288">
+                <coordinates>139.38639811327292,35.5569180882112,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="291">
+            <name>神奈川県立相模原弥栄高等学校</name>
+            <description>神奈川県立相模原弥栄高等学校, 8, Chuo Ward, Sagamihara, Yaei 3-chome 252-0229, Japan</description>
+            <Point id="290">
+                <coordinates>139.38823550000004,35.55582575,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="293">
+            <name>相模原市立弥栄小学校</name>
+            <description>Yaei Elementary School, 10, Chuo Ward, Sagamihara, Yaei 3-chome 252-0229, Japan</description>
+            <Point id="292">
+                <coordinates>139.38765968349907,35.55761846066285,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="295">
+            <name>愛川町立中津小学校</name>
+            <description>愛川町立中津小学校, Nakatsu, Aikawa, 243-0303, Japan</description>
+            <Point id="294">
+                <coordinates>139.33358926439325,35.511719833119,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="297">
+            <name>厚木市立北小学校</name>
+            <description>厚木市立北小学校, Atsugi, 243-0803, Japan</description>
+            <Point id="296">
+                <coordinates>139.3591172704815,35.50403615542539,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="299">
+            <name>神奈川県立麻溝台高等学校</name>
+            <description>神奈川県立麻溝台高等学校, 1, Minami Ward, Sagamihara, Kitazato 2-chome 252-0329, Japan</description>
+            <Point id="298">
+                <coordinates>139.39875348458716,35.53915757806698,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="301">
+            <name>神奈川県立相模原高等学校</name>
+            <description>神奈川県立相模原高等学校, 20, Chuo Ward, Sagamihara, Yokoyama 1-chome 252-0242, Japan</description>
+            <Point id="300">
+                <coordinates>139.36535798351966,35.568556399618245,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="303">
+            <name>相模原市立作の口小学校</name>
+            <description>相模原市立作の口小学校, 1, Midori Ward, Sagamihara, Shimokuzawa 252-0134, Japan</description>
+            <Point id="302">
+                <coordinates>139.34997318730507,35.56944070505307,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="305">
+            <name>神奈川県立愛川高等学校</name>
+            <description>神奈川県立愛川高等学校, 1, Mimase, Aikawa, 243-0308, Japan</description>
+            <Point id="304">
+                <coordinates>139.31746947041535,35.53250719461705,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="307">
+            <name>スクールIE</name>
+            <description>スクールIE, 厚木愛川津久井線, Nakatsu, Atsugi, 坂本 243-0206, Japan</description>
+            <Point id="306">
+                <coordinates>139.3573037,35.5015502,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="309">
+            <name>相模原市立由野台中学校</name>
+            <description>相模原市立由野台中学校, 3, Chuo Ward, Sagamihara, Yoshinodai 3-chome 252-0222, Japan</description>
+            <Point id="308">
+                <coordinates>139.39504168047466,35.55635920801968,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="311">
+            <name>相模原市立富士見小学校</name>
+            <description>相模原市立富士見小学校, 1, Chuo Ward, Sagamihara, Fujimi 2-chome 252-0236, Japan</description>
+            <Point id="310">
+                <coordinates>139.37924929235552,35.568321734464824,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="313">
+            <name>相模原市立清新中学校</name>
+            <description>相模原市立清新中学校, 1, Chuo Ward, Sagamihara, Seishin 8-chome 252-0216, Japan</description>
+            <Point id="312">
+                <coordinates>139.36228934510584,35.57261046690769,0.0</coordinates>
+            </Point>
+        </Placemark>
+    </Document>
+</kml>

@@ -1,0 +1,356 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2" xmlns:gx="http://www.google.com/kml/ext/2.2">
+    <Document id="315">
+        <name>コンビニ</name>
+        <Placemark id="317">
+            <name>ローソン・スリーエフ</name>
+            <description>Lawson Three F, 鍛冶谷相模原線, Chuo Ward, Sagamihara, Tanashioda 3-chome 252-0245, Japan</description>
+            <Point id="316">
+                <coordinates>139.3528417728835,35.535310651511075,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="319">
+            <name>ローソン</name>
+            <description>Lawson, 厚木城山線, Chuo Ward, Sagamihara, Tanashioda 1-chome 252-0243, Japan</description>
+            <Point id="318">
+                <coordinates>139.3604819,35.5425693,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="321">
+            <name>セブン-イレブン</name>
+            <description>7-Eleven, 26, Chuo Ward, Sagamihara, Tanashioda 3-chome 252-0245, Japan</description>
+            <Point id="320">
+                <coordinates>139.35549455,35.52979225,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="323">
+            <name>セブン-イレブン</name>
+            <description>7-Eleven, 相模原茅ヶ崎線, Chuo Ward, Sagamihara, Kamimizo 252-0336, Japan</description>
+            <Point id="322">
+                <coordinates>139.3692443,35.537426749999995,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="325">
+            <name>ローソン・スリーエフ</name>
+            <description>ローソン・スリーエフ, 相模原茅ヶ崎線, Chuo Ward, Sagamihara, Kamimizo 252-0336, Japan</description>
+            <Point id="324">
+                <coordinates>139.36264648342612,35.54422716946944,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="327">
+            <name>ファミリーマート</name>
+            <description>FamilyMart, 原当麻陸橋, Minami Ward, Sagamihara, 252-0336, Japan</description>
+            <Point id="326">
+                <coordinates>139.3694641,35.5324189,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="329">
+            <name>セブン-イレブン</name>
+            <description>7-Eleven, National Highway Route 129, Chuo Ward, Sagamihara, Tanashioda 1-chome 252-0243, Japan</description>
+            <Point id="328">
+                <coordinates>139.3576331513683,35.54679442569484,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="331">
+            <name>ファミリーマート</name>
+            <description>FamilyMart, 相模原茅ヶ崎線, Chuo Ward, Sagamihara, Kamimizo 252-0336, Japan</description>
+            <Point id="330">
+                <coordinates>139.363893,35.5467808,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="333">
+            <name>ファミリーマート</name>
+            <description>FamilyMart, 1, Nakatsu, Aikawa, 243-0303, Japan</description>
+            <Point id="332">
+                <coordinates>139.3470953,35.52930395,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="335">
+            <name>セブン-イレブン</name>
+            <description>7-Eleven, 鍛冶谷相模原線, Chuo Ward, Sagamihara, Tanashioda 3-chome 252-0245, Japan</description>
+            <Point id="334">
+                <coordinates>139.34440398846147,35.538228695854926,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="337">
+            <name>ローソン</name>
+            <description>Lawson, National Highway Route 129, Chuo Ward, Sagamihara, Tanashioda 1-chome 252-0243, Japan</description>
+            <Point id="336">
+                <coordinates>139.3556621,35.5483851,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="339">
+            <name>ファミリーマート</name>
+            <description>FamilyMart, 古山橋, Minami Ward, Sagamihara, 252-0336, Japan</description>
+            <Point id="338">
+                <coordinates>139.3716248,35.5456955,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="341">
+            <name>ローソン・スリーエフ</name>
+            <description>Lawson･Three F, 相模原茅ヶ崎線, Minami Ward, Sagamihara, Kamimizo 252-0336, Japan</description>
+            <Point id="340">
+                <coordinates>139.3738697,35.5293765,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="343">
+            <name>ファミリーマート</name>
+            <description>FamilyMart, 薊ヶ谷橋, Minami Ward, Sagamihara, Shimomizo 252-0336, Japan</description>
+            <Point id="342">
+                <coordinates>139.3764873,35.5322228,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="345">
+            <name>ファミリーマート</name>
+            <description>FamilyMart, 相模原町田線, Minami Ward, Sagamihara, 252-0335, Japan</description>
+            <Point id="344">
+                <coordinates>139.3740714,35.5274406,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="347">
+            <name>ファミリーマート</name>
+            <description>FamilyMart, 中の沢橋, Minami Ward, Sagamihara, Shimomizo 252-0336, Japan</description>
+            <Point id="346">
+                <coordinates>139.3785229,35.5359591,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="349">
+            <name>サークルK</name>
+            <description>Circle K, 丸崎橋, Chuo Ward, Sagamihara, Yokodai 1-chome 252-0226, Japan</description>
+            <Point id="348">
+                <coordinates>139.3658809,35.5515366,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="351">
+            <name>セブンイレブン(Seven-Eleven)</name>
+            <description>セブンイレブン(Seven-Eleven), 下原やえざくら通り, Minami Ward, Sagamihara, Shimomizo 252-8538, Japan</description>
+            <Point id="350">
+                <coordinates>139.380117,35.5370665,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="353">
+            <name>ローソンストア100</name>
+            <description>Lawson Store 100, 鍛冶谷相模原線, Chuo Ward, Sagamihara, Tana 252-0246, Japan</description>
+            <Point id="352">
+                <coordinates>139.33905094968136,35.54169731156111,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="355">
+            <name>ローソン</name>
+            <description>Lawson, 東外通り, Atsugi, 243-0801, Japan</description>
+            <Point id="354">
+                <coordinates>139.3552712,35.5192069,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="357">
+            <name>ローソン</name>
+            <description>Lawson, 相模原茅ヶ崎線, Chuo Ward, Sagamihara, Kamimizo 6-chome 252-0243, Japan</description>
+            <Point id="356">
+                <coordinates>139.3584557,35.5540914,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="359">
+            <name>ファミリーマート</name>
+            <description>FamilyMart, Ken-O Expressway, Sumida, Aikawa, Kasugadai 3-chome 243-0302, Japan</description>
+            <Point id="358">
+                <coordinates>139.3393367,35.5268969,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="361">
+            <name>ファミリーマート</name>
+            <description>FamilyMart, 国道129号, Atsugi, Kamiechi 243-0801, Japan</description>
+            <Point id="360">
+                <coordinates>139.3608982,35.5174746,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="363">
+            <name>ローソン</name>
+            <description>Lawson, 相模原町田線, Minami Ward, Sagamihara, Shimomizo 252-0335, Japan</description>
+            <Point id="362">
+                <coordinates>139.3811175,35.5282312,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="365">
+            <name>ローソン</name>
+            <description>ローソン, 鍛冶谷相模原線, Chuo Ward, Sagamihara, Tana 252-0246, Japan</description>
+            <Point id="364">
+                <coordinates>139.33728,35.5451024,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="367">
+            <name>セブン-イレブン</name>
+            <description>7-Eleven, 相武台相模原線, Chuo Ward, Sagamihara, Midorigaoka 1-chome 252-0225, Japan</description>
+            <Point id="366">
+                <coordinates>139.3808465,35.546534,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="369">
+            <name>ローソン</name>
+            <description>Lawson, 春日通り, Nakatsu, Aikawa, Kasugadai 3-chome 243-0302, Japan</description>
+            <Point id="368">
+                <coordinates>139.339784,35.5232192,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="371">
+            <name>ファミリーマート</name>
+            <description>FamilyMart, 7, Chuo Ward, Sagamihara, Yokodai 5-chome 252-0225, Japan</description>
+            <Point id="370">
+                <coordinates>139.3777949716791,35.550530473560805,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="373">
+            <name>セブン-イレブン</name>
+            <description>7-Eleven, 相模原市中央区田名3992-1 相模原愛川線, Chuo Ward, Sagamihara, Tana 252-0244, Japan</description>
+            <Point id="372">
+                <coordinates>139.3492107,35.555713,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="375">
+            <name>コンビニショップ泉屋</name>
+            <description>コンビニショップ泉屋, 東外通り, Atsugi, 243-0801, Japan</description>
+            <Point id="374">
+                <coordinates>139.35637,35.5153823,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="377">
+            <name>スリーエフ</name>
+            <description>スリーエフ, 春日通り, Nakatsu, Aikawa, Kasugadai 3-chome 243-0302, Japan</description>
+            <Point id="376">
+                <coordinates>139.3373142,35.5247288,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="379">
+            <name>セブン-イレブン</name>
+            <description>7-Eleven, 相模原愛川線, Chuo Ward, Sagamihara, Kamimizo 3-chome 252-0243, Japan</description>
+            <Point id="378">
+                <coordinates>139.3563836,35.5575785,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="381">
+            <name>ファミリーマート</name>
+            <description>FamilyMart, 国道129号, Chuo Ward, Sagamihara, Kamimizo 2-chome 252-0244, Japan</description>
+            <Point id="380">
+                <coordinates>139.34845816518668,35.55620201807384,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="383">
+            <name>セブン-イレブン</name>
+            <description>7-Eleven, Ken-O Expressway, Sumida, Aikawa, Kasugadai 3-chome 243-0302, Japan</description>
+            <Point id="382">
+                <coordinates>139.3327324,35.5313256,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="385">
+            <name>セブン-イレブン</name>
+            <description>7-Eleven, 春日通り, Nakatsu, Aikawa, Kasugadai 3-chome 243-0302, Japan</description>
+            <Point id="384">
+                <coordinates>139.3351154,35.5259266,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="387">
+            <name>セブン-イレブン</name>
+            <description>7-Eleven, 相模原愛川線, Chuo Ward, Sagamihara, Tana 252-0244, Japan</description>
+            <Point id="386">
+                <coordinates>139.3394669,35.5520809,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="389">
+            <name>セブン-イレブン</name>
+            <description>7-Eleven, 芝溝街道, Chuo Ward, Sagamihara, Yokodai 2-chome 252-0226, Japan</description>
+            <Point id="388">
+                <coordinates>139.3703799,35.5575036,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="391">
+            <name>ローソン</name>
+            <description>Lawson, 相模原愛川線, Chuo Ward, Sagamihara, Tana 252-0244, Japan</description>
+            <Point id="390">
+                <coordinates>139.33666941653615,35.55072801474731,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="393">
+            <name>セブン-イレブン</name>
+            <description>7-Eleven, 厚木城山線, Chuo Ward, Sagamihara, Kamimizo 2-chome 252-0241, Japan</description>
+            <Point id="392">
+                <coordinates>139.35323824407823,35.5600239566634,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="395">
+            <name>サークルK</name>
+            <description>Circle K, 相武台相模原線, Chuo Ward, Sagamihara, Hikarigaoka 2-chome 252-0227, Japan</description>
+            <Point id="394">
+                <coordinates>139.37488446290757,35.556899594508565,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="397">
+            <name>ファミリーマート</name>
+            <description>FamilyMart, 相武台相模原線, Minami Ward, Sagamihara, Kitazato 1-chome 252-0373, Japan</description>
+            <Point id="396">
+                <coordinates>139.3894709,35.536690750000005,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="399">
+            <name>ローソン</name>
+            <description>Lawson, Shiyakusho mae ave., Chuo Ward, Sagamihara, Yokoyama 6-chome 252-0238, Japan</description>
+            <Point id="398">
+                <coordinates>139.36682795639427,35.56052597079692,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="401">
+            <name>ファミリーマート</name>
+            <description>FamilyMart, 相模原愛川線, Chuo Ward, Sagamihara, Tana 252-0246, Japan</description>
+            <Point id="400">
+                <coordinates>139.3329738192266,35.54988775299406,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="403">
+            <name>ファミリーマート</name>
+            <description>FamilyMart, 25, Chuo Ward, Sagamihara, Midorigaoka 2-chome 252-0225, Japan</description>
+            <Point id="402">
+                <coordinates>139.3869379,35.5483159,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="405">
+            <name>ローソンストア100</name>
+            <description>Lawson Store 100, 厚木城山線, Chuo Ward, Sagamihara, Kamimizo 2-chome 252-0241, Japan</description>
+            <Point id="404">
+                <coordinates>139.35210076508758,35.561378710381035,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="407">
+            <name>セブン-イレブン</name>
+            <description>7-Eleven, 相模原大磯線, Nakatsu, Aikawa, 243-0303, Japan</description>
+            <Point id="406">
+                <coordinates>139.3345241,35.5200205,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="409">
+            <name>ファミリーマート</name>
+            <description>FamilyMart, 相模原大磯線, Sumida, Aikawa, Kasugadai 3-chome 243-0302, Japan</description>
+            <Point id="408">
+                <coordinates>139.3287715,35.5286119,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="411">
+            <name>セブンイレブン</name>
+            <description>セブンイレブン, 西外通り, Nakatsu, Aikawa, Kasugadai 1-chome 243-0303, Japan</description>
+            <Point id="410">
+                <coordinates>139.3400536,35.5153933,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="413">
+            <name>セブン-イレブン</name>
+            <description>7-Eleven, 相模原大磯線, Chuo Ward, Sagamihara, 252-0244, Japan</description>
+            <Point id="412">
+                <coordinates>139.33465395812195,35.553281686740654,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="415">
+            <name>ファミリーマート</name>
+            <description>FamilyMart, 相模原大磯線, Chuo Ward, Sagamihara, 252-0244, Japan</description>
+            <Point id="414">
+                <coordinates>139.3381275,35.5565482,0.0</coordinates>
+            </Point>
+        </Placemark>
+    </Document>
+</kml>

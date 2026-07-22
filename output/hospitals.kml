@@ -1,0 +1,356 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2" xmlns:gx="http://www.google.com/kml/ext/2.2">
+    <Document id="417">
+        <name>病院</name>
+        <Placemark id="419">
+            <name>ツルハドラッグ</name>
+            <description>Tsuruha, 相模原茅ヶ崎線, Minami Ward, Sagamihara, Kamimizo 252-0336, Japan</description>
+            <Point id="418">
+                <coordinates>139.36955169999996,35.533681899692446,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="421">
+            <name>ウェルパーク</name>
+            <description>Welpark, 薊ヶ谷橋, Minami Ward, Sagamihara, Shimomizo 252-0336, Japan</description>
+            <Point id="420">
+                <coordinates>139.37618251785665,35.53146929969226,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="423">
+            <name>馬嶋歯科医院</name>
+            <description>馬嶋歯科医院, 相模原町田線, Minami Ward, Sagamihara, 252-0336, Japan</description>
+            <Point id="422">
+                <coordinates>139.37268329999998,35.52635339969183,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="425">
+            <name>ドラッグセイムス　相模原上溝店</name>
+            <description>Drug Seims, 丸崎橋, Chuo Ward, Sagamihara, Yokodai 1-chome 252-0226, Japan</description>
+            <Point id="424">
+                <coordinates>139.3653762,35.55095619969392,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="427">
+            <name>マツモトキヨシ</name>
+            <description>Matsumoto Kiyoshi, 下中丸橋, Minami Ward, Sagamihara, Shimomizo 252-0335, Japan</description>
+            <Point id="426">
+                <coordinates>139.3770315,35.529779399692124,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="429">
+            <name>社会三思会愛川クリニック</name>
+            <description>社会三思会愛川クリニック, Ken-O Expressway, Sumida, Aikawa, Kasugadai 3-chome 243-0302, Japan</description>
+            <Point id="428">
+                <coordinates>139.3422007237092,35.526846849691864,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="431">
+            <name>馬嶋医院</name>
+            <description>馬嶋医院, 相模原茅ヶ崎線, Minami Ward, Sagamihara, 252-0335, Japan</description>
+            <Point id="430">
+                <coordinates>139.37641569999997,35.52612519969181,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="433">
+            <name>中村病院</name>
+            <description>中村病院, 与次右ェ門橋, Chuo Ward, Sagamihara, Kamimizo 6-chome 252-0243, Japan</description>
+            <Point id="432">
+                <coordinates>139.356759,35.554687899694244,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="435">
+            <name>田名薬局</name>
+            <description>田名薬局, 鍛冶谷相模原線, Chuo Ward, Sagamihara, Tana 252-0246, Japan</description>
+            <Point id="434">
+                <coordinates>139.3376436,35.545778899693474,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="437">
+            <name>宮田医院</name>
+            <description>宮田医院, 鍛冶谷相模原線, Chuo Ward, Sagamihara, Tana 252-0246, Japan</description>
+            <Point id="436">
+                <coordinates>139.3373304,35.54553199969346,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="439">
+            <name>正来耳鼻咽喉科医院</name>
+            <description>正来耳鼻咽喉科医院, 相武台相模原線, Chuo Ward, Sagamihara, Hikarigaoka 2-chome 252-0227, Japan</description>
+            <Point id="438">
+                <coordinates>139.37674209999997,35.551469699693975,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="441">
+            <name>横田歯科医院</name>
+            <description>横田歯科医院, 春日通り, Nakatsu, Aikawa, Kasugadai 3-chome 243-0302, Japan</description>
+            <Point id="440">
+                <coordinates>139.3366411,35.52579129969178,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="443">
+            <name>かもめ薬局　なぎさ店</name>
+            <description>かもめ薬局　なぎさ店, 相模原愛川線, Chuo Ward, Sagamihara, Tana 252-0244, Japan</description>
+            <Point id="442">
+                <coordinates>139.33951080000003,35.551223499693954,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="445">
+            <name>星ケ丘眼科</name>
+            <description>星ケ丘眼科, 芝溝街道, Chuo Ward, Sagamihara, Yokodai 2-chome 252-0226, Japan</description>
+            <Point id="444">
+                <coordinates>139.367814,35.55751729969449,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="447">
+            <name>羽田内科</name>
+            <description>Chuo Ward, Sagamihara, Tana 252-0244, Japan</description>
+            <Point id="446">
+                <coordinates>139.3388389,35.55158799969397,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="449">
+            <name>片野接骨院</name>
+            <description>相模原愛川線, Chuo Ward, Sagamihara, Tana 252-0244, Japan</description>
+            <Point id="448">
+                <coordinates>139.34017739999996,35.5529986996941,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="451">
+            <name>星が丘整形外科リハビリテーションクリニック</name>
+            <description>星が丘整形外科リハビリテーションクリニック, 芝溝街道, Chuo Ward, Sagamihara, Yokodai 2-chome 252-0226, Japan</description>
+            <Point id="450">
+                <coordinates>139.3686544,35.55854649969458,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="453">
+            <name>マツモトキヨシ愛川店</name>
+            <description>マツモトキヨシ愛川店, Ken-O Expressway, Sumida, Aikawa, Kasugadai 3-chome 243-0302, Japan</description>
+            <Point id="452">
+                <coordinates>139.33044439999998,35.532620099692366,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="455">
+            <name>田名ひかり歯科</name>
+            <description>田名ひかり歯科, 相模原愛川線, Chuo Ward, Sagamihara, Tana 252-0244, Japan</description>
+            <Point id="454">
+                <coordinates>139.33615269999999,35.551077899693944,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="457">
+            <name>ウェルパーク</name>
+            <description>Welpark, 相模原大磯線, Chuo Ward, Sagamihara, 252-0244, Japan</description>
+            <Point id="456">
+                <coordinates>139.33580898943796,35.552802499694096,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="459">
+            <name>みどり公園薬局</name>
+            <description>みどり公園薬局, 東外通り, Atsugi, 243-0801, Japan</description>
+            <Point id="458">
+                <coordinates>139.3573208,35.511287699690556,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="461">
+            <name>相模原友愛温泉病院</name>
+            <description>相模原友愛温泉病院, 相武台相模原線, Minami Ward, Sagamihara, Kitazato 1-chome 252-0373, Japan</description>
+            <Point id="460">
+                <coordinates>139.3906975115408,35.53726514969276,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="463">
+            <name>たんぽぽ薬局</name>
+            <description>たんぽぽ薬局, Shiyakusho mae ave., Chuo Ward, Sagamihara, Yokoyama 6-chome 252-0238, Japan</description>
+            <Point id="462">
+                <coordinates>139.3667913,35.56090479969478,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="465">
+            <name>AOI湘北病院</name>
+            <description>AOI湘北病院, 相模原立川線, Chuo Ward, Sagamihara, Yokoyama 4-chome 252-0242, Japan</description>
+            <Point id="464">
+                <coordinates>139.35629348759983,35.56406209969505,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="467">
+            <name>クリエイトSD</name>
+            <description>Create SD, Ginga Higashi St., Chuo Ward, Sagamihara, Matsugaoka 1-chome 252-0222, Japan</description>
+            <Point id="466">
+                <coordinates>139.38907600385505,35.548863399693744,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="469">
+            <name>中村整形外科</name>
+            <description>中村整形外科, 相模原大磯線, Sumida, Aikawa, Kasugadai 3-chome 243-0302, Japan</description>
+            <Point id="468">
+                <coordinates>139.3269158,35.527778599691956,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="471">
+            <name>野呂医院</name>
+            <description>Noro Clinic, 芝溝街道, Chuo Ward, Sagamihara, Aioi 3-chome 252-0229, Japan</description>
+            <Point id="470">
+                <coordinates>139.37535124481576,35.560890499694786,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="473">
+            <name>光ケ丘歯科医院</name>
+            <description>光ケ丘歯科医院, 芝溝街道, Chuo Ward, Sagamihara, Aioi 3-chome 252-0229, Japan</description>
+            <Point id="472">
+                <coordinates>139.37952849999996,35.55864789969457,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="475">
+            <name>フロンティア薬局</name>
+            <description>フロンティア薬局, 北里けやき通り, Minami Ward, Sagamihara, Kitazato 1-chome 252-0373, Japan</description>
+            <Point id="474">
+                <coordinates>139.3933594,35.53657019969269,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="477">
+            <name>日本調剤</name>
+            <description>日本調剤, 北里けやき通り, Minami Ward, Sagamihara, Kitazato 1-chome 252-0373, Japan</description>
+            <Point id="476">
+                <coordinates>139.39353849999998,35.5366264996927,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="479">
+            <name>新成堂薬局</name>
+            <description>新成堂薬局, 北里けやき通り, Minami Ward, Sagamihara, Kitazato 1-chome 252-0373, Japan</description>
+            <Point id="478">
+                <coordinates>139.3937831,35.53654709969269,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="481">
+            <name>みのわ診療所</name>
+            <description>みのわ診療所, 相模原大磯線, Sumida, Aikawa, Kasugadai 3-chome 243-0302, Japan</description>
+            <Point id="480">
+                <coordinates>139.3251592,35.530899999692224,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="483">
+            <name>和田整形外科</name>
+            <description>和田整形外科, 厚木愛川津久井線, Sumida, Aikawa, Kasugadai 2-chome 243-0302, Japan</description>
+            <Point id="482">
+                <coordinates>139.3250013,35.53096809969221,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="485">
+            <name>箕岡医院</name>
+            <description>箕岡医院, 横山公園通り, Chuo Ward, Sagamihara, Yokoyama 6-chome 252-0242, Japan</description>
+            <Point id="484">
+                <coordinates>139.3656464,35.56454759969509,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="487">
+            <name>サンドラッグ</name>
+            <description>Sundrug, 芝溝街道, Chuo Ward, Sagamihara, Aioi 3-chome 252-0229, Japan</description>
+            <Point id="486">
+                <coordinates>139.3794298,35.559833999694696,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="489">
+            <name>ウエルシア薬局</name>
+            <description>Welcia, 市役所さくら通り, Chuo Ward, Sagamihara, Chiyoda 2-chome 252-0239, Japan</description>
+            <Point id="488">
+                <coordinates>139.37161019999996,35.56362269969502,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="491">
+            <name>スギ薬局</name>
+            <description>Sugi Pharmacy, 北里けやき通り, Minami Ward, Sagamihara, Kitazato 1-chome 252-0373, Japan</description>
+            <Point id="490">
+                <coordinates>139.3950519,35.53672039969272,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="493">
+            <name>さくら薬局</name>
+            <description>Sakura Pharmacy, 北里けやき通り, Minami Ward, Sagamihara, Kitazato 1-chome 252-0373, Japan</description>
+            <Point id="492">
+                <coordinates>139.3953674,35.53676739969271,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="495">
+            <name>さがみ中央眼科</name>
+            <description>さがみ中央眼科, Shiyakusho mae ave., Chuo Ward, Sagamihara, Yokoyama 6-chome 252-0238, Japan</description>
+            <Point id="494">
+                <coordinates>139.369906,35.564627599695086,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="497">
+            <name>日本調剤</name>
+            <description>日本調剤, 北里けやき通り, Minami Ward, Sagamihara, Kitazato 1-chome 252-0373, Japan</description>
+            <Point id="496">
+                <coordinates>139.3955885,35.53678059969271,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="499">
+            <name>けやき歯科医院</name>
+            <description>けやき歯科医院, 芝溝街道, Chuo Ward, Sagamihara, Aioi 3-chome 252-0229, Japan</description>
+            <Point id="498">
+                <coordinates>139.3812335,35.56035799969474,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="501">
+            <name>セイムス北里薬局</name>
+            <description>セイムス北里薬局, 北里けやき通り, Minami Ward, Sagamihara, Kitazato 2-chome 252-0329, Japan</description>
+            <Point id="500">
+                <coordinates>139.3963509,35.53684219969272,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="503">
+            <name>ドラッグセイムス</name>
+            <description>Drug Seims, Shiyakusho mae ave., Chuo Ward, Sagamihara, Yokoyama 6-chome 252-0238, Japan</description>
+            <Point id="502">
+                <coordinates>139.3684506,35.5658719996952,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="505">
+            <name>名称なし</name>
+            <description>厚木愛川津久井線, Sumida, Aikawa, Kasugadai 2-chome 243-0302, Japan</description>
+            <Point id="504">
+                <coordinates>139.32164275525565,35.530231549692154,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="507">
+            <name>名称なし</name>
+            <description>Shiyakusho mae ave., Chuo Ward, Sagamihara, Yokoyama 6-chome 252-0238, Japan</description>
+            <Point id="506">
+                <coordinates>139.36644776510127,35.56680299969529,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="509">
+            <name>八仙堂漢方薬局　相模原店</name>
+            <description>八仙堂漢方薬局　相模原店, 相模原市中央区横山２丁目 Shiyakusho mae ave., Chuo Ward, Sagamihara, Yokoyama 6-chome 252-0242, Japan</description>
+            <Point id="508">
+                <coordinates>139.3664294,35.56678299969528,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="511">
+            <name>てるてファミリー歯科</name>
+            <description>てるてファミリー歯科, 相模原立川線, Chuo Ward, Sagamihara, Yokoyama 4-chome 252-0242, Japan</description>
+            <Point id="510">
+                <coordinates>139.36140563567048,35.568149799695405,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="513">
+            <name>てるて産科クリニック</name>
+            <description>てるて産科クリニック, 横山歩道橋, Chuo Ward, Sagamihara, Yokoyama 4-chome 252-0242, Japan</description>
+            <Point id="512">
+                <coordinates>139.36044589999997,35.56823149969542,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="515">
+            <name>小幡皮フ科クリニック</name>
+            <description>小幡皮フ科クリニック, National Highway Route 129, Atsugi, Yamagiwa 243-0803, Japan</description>
+            <Point id="514">
+                <coordinates>139.3607482,35.50400929968994,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="517">
+            <name>河野内科医院</name>
+            <description>河野内科医院, 相模原愛川線, Sumida, Aikawa, 243-0308, Japan</description>
+            <Point id="516">
+                <coordinates>139.3200078,35.53046039969218,0.0</coordinates>
+            </Point>
+        </Placemark>
+    </Document>
+</kml>

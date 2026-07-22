@@ -1,0 +1,405 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2" xmlns:gx="http://www.google.com/kml/ext/2.2">
+    <Document id="103">
+        <Placemark id="105">
+            <name>ふじ第二保育園</name>
+            <description>住所：ふじ第二保育園, 相模原茅ヶ崎線, Chuo Ward, Sagamihara, Kamimizo 252-0336, Japan
+距離：728m</description>
+            <Point id="104">
+                <coordinates>139.36265189650925,35.54258054969321,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="107">
+            <name>けやきの子幼稚園</name>
+            <description>住所：けやきの子幼稚園, 相模原茅ヶ崎線, Chuo Ward, Sagamihara, Kamimizo 252-0336, Japan
+距離：1030m</description>
+            <Point id="106">
+                <coordinates>139.36375521844064,35.54522549969343,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="109">
+            <name>光明幼稚園</name>
+            <description>住所：光明幼稚園, 厚木城山線, Minami Ward, Sagamihara, Taima 252-0336, Japan
+距離：1063m</description>
+            <Point id="108">
+                <coordinates>139.36899036141455,35.5306140996922,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="111">
+            <name>南上溝保育園</name>
+            <description>住所：南上溝保育園, 諏訪ヶ谷戸橋, Chuo Ward, Sagamihara, Kamimizo 252-0243, Japan
+距離：1456m</description>
+            <Point id="110">
+                <coordinates>139.3630739700322,35.54932114969378,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="113">
+            <name>相模原市立麻溝保育園</name>
+            <description>住所：相模原市立麻溝保育園, 相模原町田線, Minami Ward, Sagamihara, 252-0336, Japan
+距離：1651m</description>
+            <Point id="112">
+                <coordinates>139.37333714952808,35.52679204969186,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="115">
+            <name>ひよこ第２保育園</name>
+            <description>住所：ひよこ第２保育園, 田尻橋, Chuo Ward, Sagamihara, Kamimizo 7-chome 252-0243, Japan
+距離：1743m</description>
+            <Point id="114">
+                <coordinates>139.36306407237305,35.55189964969401,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="117">
+            <name>みずほ幼稚園</name>
+            <description>住所：みずほ幼稚園, 相模原茅ヶ崎線, Chuo Ward, Sagamihara, Kamimizo 6-chome 252-0243, Japan
+距離：1769m</description>
+            <Point id="116">
+                <coordinates>139.3599640429075,35.55254514969407,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="119">
+            <name>中津幼稚園</name>
+            <description>住所：中津幼稚園, Ken-O Expressway, Sumida, Aikawa, Kasugadai 3-chome 243-0302, Japan
+距離：1783m</description>
+            <Point id="118">
+                <coordinates>139.344309,35.52580699969177,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="121">
+            <name>どんぐりこども園 分園</name>
+            <description>住所：どんぐりこども園 分園, 与次右ェ門橋, Chuo Ward, Sagamihara, Kamimizo 6-chome 252-0243, Japan
+距離：1890m</description>
+            <Point id="120">
+                <coordinates>139.35509784389438,35.55318569969411,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="123">
+            <name>ひよこ保育園</name>
+            <description>住所：ひよこ保育園, 相模原茅ヶ崎線, Chuo Ward, Sagamihara, Kamimizo 6-chome 252-0243, Japan
+距離：1932m</description>
+            <Point id="122">
+                <coordinates>139.3601898090137,35.5541049996942,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="125">
+            <name>虹ケ丘幼稚園</name>
+            <description>住所：虹ケ丘幼稚園, 相武台相模原線, Chuo Ward, Sagamihara, Midorigaoka 1-chome 252-0225, Japan
+距離：2049m</description>
+            <Point id="124">
+                <coordinates>139.3767919968896,35.54840664969371,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="127">
+            <name>田名保育園</name>
+            <description>住所：田名保育園, 鍛冶谷相模原線, Chuo Ward, Sagamihara, Tana 252-0246, Japan
+距離：2054m</description>
+            <Point id="126">
+                <coordinates>139.3399597,35.54617099969353,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="129">
+            <name>相模原市立陽光台保育園</name>
+            <description>住所：相模原市立陽光台保育園, 相武台相模原線, Chuo Ward, Sagamihara, Hikarigaoka 2-chome 252-0227, Japan
+距離：2321m</description>
+            <Point id="128">
+                <coordinates>139.37382500820212,35.553831099694165,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="131">
+            <name>鳩川幼稚園</name>
+            <description>住所：鳩川幼稚園, 相模原愛川線, Chuo Ward, Sagamihara, Kamimizo 3-chome 252-0243, Japan
+距離：2343m</description>
+            <Point id="130">
+                <coordinates>139.35382743529595,35.557334049694475,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="133">
+            <name>上田名幼稚園</name>
+            <description>住所：上田名幼稚園, 相模原愛川線, Chuo Ward, Sagamihara, Tana 252-0244, Japan
+距離：2415m</description>
+            <Point id="132">
+                <coordinates>139.338057,35.549635999693805,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="135">
+            <name>中央幼稚園</name>
+            <description>住所：中央幼稚園, 相武台相模原線, Chuo Ward, Sagamihara, Hikarigaoka 2-chome 252-0227, Japan
+距離：2616m</description>
+            <Point id="134">
+                <coordinates>139.37806762544696,35.554538899694236,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="137">
+            <name>星が丘幼稚園</name>
+            <description>住所：星が丘幼稚園, 芝溝街道, Chuo Ward, Sagamihara, Yokodai 2-chome 252-0226, Japan
+距離：2630m</description>
+            <Point id="136">
+                <coordinates>139.37049243154718,35.55848099969457,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="139">
+            <name>上溝保育園</name>
+            <description>住所：上溝保育園, 相武台相模原線, Chuo Ward, Sagamihara, Hikarigaoka 2-chome 252-0227, Japan
+距離：2732m</description>
+            <Point id="138">
+                <coordinates>139.37998549644243,35.55445444969422,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="141">
+            <name>どんぐりこども園</name>
+            <description>住所：どんぐりこども園, 相模原立川線, Chuo Ward, Sagamihara, Kamimizo 5-chome 252-0243, Japan
+距離：2736m</description>
+            <Point id="140">
+                <coordinates>139.35621366071427,35.56100034969479,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="143">
+            <name>名称なし</name>
+            <description>住所：春日通り, Nakatsu, Aikawa, Kasugadai 3-chome 243-0302, Japan
+距離：2795m</description>
+            <Point id="142">
+                <coordinates>139.33191725709935,35.524037599691624,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="145">
+            <name>春日台幼稚園</name>
+            <description>住所：春日台幼稚園, 春日通り, Nakatsu, Aikawa, Kasugadai 3-chome 243-0302, Japan
+距離：2817m</description>
+            <Point id="144">
+                <coordinates>139.33208799999997,35.52389099969162,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="147">
+            <name>友愛保育園</name>
+            <description>住所：友愛保育園, Shirozaka, Chuo Ward, Sagamihara, Suigotana 3-chome 252-0246, Japan
+距離：2873m</description>
+            <Point id="146">
+                <coordinates>139.329781,35.54605299969351,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="149">
+            <name>ふじ乳児保育園</name>
+            <description>住所：ふじ乳児保育園, Shiyakusho mae ave., Chuo Ward, Sagamihara, Yokoyama 6-chome 252-0238, Japan
+距離：2956m</description>
+            <Point id="148">
+                <coordinates>139.3678601290871,35.56212164969487,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="151">
+            <name>愛川町立春日台保育園</name>
+            <description>住所：愛川町立春日台保育園, 3, Nakatsu, Aikawa, Kasugadai 2-chome 243-0302, Japan
+距離：2973m</description>
+            <Point id="150">
+                <coordinates>139.32911186141592,35.52487519969169,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="153">
+            <name>星ケ丘二葉園</name>
+            <description>住所：星ケ丘二葉園, Shiyakusho mae ave., Chuo Ward, Sagamihara, Yokoyama 6-chome 252-0238, Japan
+距離：3005m</description>
+            <Point id="152">
+                <coordinates>139.37007943744743,35.56210379969488,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="155">
+            <name>名称なし</name>
+            <description>住所：相模原立川線, Chuo Ward, Sagamihara, Yokoyama 4-chome 252-0242, Japan
+距離：3065m</description>
+            <Point id="154">
+                <coordinates>139.359472125,35.56416889969506,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="157">
+            <name>よこやま幼稚園</name>
+            <description>住所：よこやま幼稚園, 相模原立川線, Chuo Ward, Sagamihara, Yokoyama 4-chome 252-0242, Japan
+距離：3120m</description>
+            <Point id="156">
+                <coordinates>139.35929794639557,35.564631849695104,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="159">
+            <name>和泉保育園</name>
+            <description>住所：和泉保育園, Ginga Higashi St., Chuo Ward, Sagamihara, Matsugaoka 1-chome 252-0222, Japan
+距離：3147m</description>
+            <Point id="158">
+                <coordinates>139.38892058129963,35.55126394969395,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="161">
+            <name>和泉保育園</name>
+            <description>住所：和泉保育園, Ginga Higashi St., Chuo Ward, Sagamihara, Matsugaoka 1-chome 252-0222, Japan
+距離：3155m</description>
+            <Point id="160">
+                <coordinates>139.3888226,35.55120219969394,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="163">
+            <name>横山台こども園</name>
+            <description>住所：横山台こども園, 相模原立川線, Chuo Ward, Sagamihara, Yokoyama 4-chome 252-0242, Japan
+距離：3160m</description>
+            <Point id="162">
+                <coordinates>139.35777790516283,35.565010249695135,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="165">
+            <name>認定こども園すこやか</name>
+            <description>住所：認定こども園すこやか, 横山公園通り, Chuo Ward, Sagamihara, Yokoyama 4-chome 252-0242, Japan
+距離：3217m</description>
+            <Point id="164">
+                <coordinates>139.36353225217442,35.56535694969516,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="167">
+            <name>田名幼稚園</name>
+            <description>住所：田名幼稚園, Shirozaka, Chuo Ward, Sagamihara, Suigotana 3-chome 252-0246, Japan
+距離：3227m</description>
+            <Point id="166">
+                <coordinates>139.32647046353412,35.549214449693764,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="169">
+            <name>楠幼稚園</name>
+            <description>住所：楠幼稚園, 相模原大磯線, Nakatsu, Aikawa, 243-0303, Japan
+距離：3298m</description>
+            <Point id="168">
+                <coordinates>139.331312,35.51722499969107,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="171">
+            <name>名称なし</name>
+            <description>住所：相模原大磯線, Nakatsu, Aikawa, 243-0303, Japan
+距離：3306m</description>
+            <Point id="170">
+                <coordinates>139.33086371082229,35.517191599691046,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="173">
+            <name>千代田保育園</name>
+            <description>住所：千代田保育園, 千代田緑道, Chuo Ward, Sagamihara, Chiyoda 4-chome 252-0228, Japan
+距離：3390m</description>
+            <Point id="172">
+                <coordinates>139.37941597135284,35.562246699694896,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="175">
+            <name>北里保育園</name>
+            <description>住所：北里保育園, 1, Minami Ward, Sagamihara, Kitazato 1-chome 252-0373, Japan
+距離：3396m</description>
+            <Point id="174">
+                <coordinates>139.396421,35.53937899969293,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="177">
+            <name>愛川町立中津保育園</name>
+            <description>住所：愛川町立中津保育園, Nakatsu, Aikawa, 243-0303, Japan
+距離：3480m</description>
+            <Point id="176">
+                <coordinates>139.33447238810749,35.51216149969062,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="179">
+            <name>てるて幼稚園</name>
+            <description>住所：てるて幼稚園, 厚木城山線, Midori Ward, Sagamihara, 252-0254, Japan
+距離：3486m</description>
+            <Point id="178">
+                <coordinates>139.34837456568692,35.5669568496953,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="181">
+            <name>むくどりこども園</name>
+            <description>住所：むくどりこども園, 国道129号, Midori Ward, Sagamihara, 252-0241, Japan
+距離：3543m</description>
+            <Point id="180">
+                <coordinates>139.34936669644424,35.56743984969535,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="183">
+            <name>kids duo</name>
+            <description>住所：kids duo, 芝溝街道, Chuo Ward, Sagamihara, Aioi 3-chome 252-0229, Japan
+距離：3603m</description>
+            <Point id="182">
+                <coordinates>139.3849717,35.56102909969478,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="185">
+            <name>誠心相陽幼稚園</name>
+            <description>住所：誠心相陽幼稚園, 相模原茅ヶ崎線, Minami Ward, Sagamihara, Isobe 252-0327, Japan
+距離：3642m</description>
+            <Point id="184">
+                <coordinates>139.387277,35.51291899969069,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="187">
+            <name>愛川町立中津南保育園</name>
+            <description>住所：愛川町立中津南保育園, Nakatsu, Aikawa, 243-0303, Japan
+距離：3666m</description>
+            <Point id="186">
+                <coordinates>139.3390673804072,35.50738324969022,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="189">
+            <name>清水こども園</name>
+            <description>住所：清水こども園, 鍛冶谷相模原線, Chuo Ward, Sagamihara, Suigotana 1-chome 252-0246, Japan
+距離：3825m</description>
+            <Point id="188">
+                <coordinates>139.32746801637114,35.55964299969467,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="191">
+            <name>相生保育園</name>
+            <description>住所：相生保育園, 芝溝街道, Chuo Ward, Sagamihara, Aioi 3-chome 252-0229, Japan
+距離：3909m</description>
+            <Point id="190">
+                <coordinates>139.3882012,35.56237849969491,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="193">
+            <name>弥生幼稚園</name>
+            <description>住所：弥生幼稚園, 富士見16号, Chuo Ward, Sagamihara, Fujimi 3-chome 252-0236, Japan
+距離：3953m</description>
+            <Point id="192">
+                <coordinates>139.38293806007573,35.56641884969525,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="195">
+            <name>愛川町立高峰保育園</name>
+            <description>住所：愛川町立高峰保育園, Mimase, Aikawa, 243-0308, Japan
+距離：4121m</description>
+            <Point id="194">
+                <coordinates>139.31322602837886,35.53467694969254,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="197">
+            <name>相模原市立麻溝台保育園</name>
+            <description>住所：相模原市立麻溝台保育園, 水道みち緑道, Minami Ward, Sagamihara, Asamizodai 8-chome 252-0315, Japan
+距離：4216m</description>
+            <Point id="196">
+                <coordinates>139.40424918022785,35.5260900996918,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="199">
+            <name>大野台保育園</name>
+            <description>住所：大野台保育園, Komorebi St., Minami Ward, Sagamihara, Asamizodai 3-chome 252-0329, Japan
+距離：4226m</description>
+            <Point id="198">
+                <coordinates>139.40376014449797,35.54829819969368,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="201">
+            <name>あかね幼稚園</name>
+            <description>住所：あかね幼稚園, National Highway Route 129, Chuo Ward, Sagamihara, Minamihashimoto 4-chome 252-0254, Japan
+距離：4265m</description>
+            <Point id="200">
+                <coordinates>139.34779997932543,35.57382114969589,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="203">
+            <name>相模栄光幼稚園</name>
+            <description>住所：相模栄光幼稚園, 矢部16号, Chuo Ward, Sagamihara, Fujimi 3-chome 229-0032, Japan
+距離：4309m</description>
+            <Point id="202">
+                <coordinates>139.38417698626847,35.56959984969552,0.0</coordinates>
+            </Point>
+        </Placemark>
+    </Document>
+</kml>

@@ -1,0 +1,356 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2" xmlns:gx="http://www.google.com/kml/ext/2.2">
+    <Document id="519">
+        <name>駅</name>
+        <Placemark id="521">
+            <name>テクノパイル田名工業団地</name>
+            <description>テクノパイル田名工業団地, National Highway Route 129, Chuo Ward, Sagamihara, Tanashioda 1-chome 252-0245, Japan</description>
+            <Point id="520">
+                <coordinates>139.3591533,35.53634729969268,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="523">
+            <name>テクノパイル田名工業団地</name>
+            <description>テクノパイル田名工業団地, National Highway Route 129, Chuo Ward, Sagamihara, Tanashioda 1-chome 252-0245, Japan</description>
+            <Point id="522">
+                <coordinates>139.3594854,35.536168399692656,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="525">
+            <name>塩田原</name>
+            <description>塩田原, 厚木城山線, Chuo Ward, Sagamihara, Tanashioda 1-chome 252-0336, Japan</description>
+            <Point id="524">
+                <coordinates>139.3630854,35.53482819969255,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="527">
+            <name>塩田原</name>
+            <description>塩田原, 厚木城山線, Chuo Ward, Sagamihara, Tanashioda 1-chome 252-0336, Japan</description>
+            <Point id="526">
+                <coordinates>139.363396,35.534627399692525,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="529">
+            <name>塩田さくら橋</name>
+            <description>塩田さくら橋, もみじ橋, Chuo Ward, Sagamihara, Tanashioda 2-chome 252-0245, Japan</description>
+            <Point id="528">
+                <coordinates>139.3539227,35.53556619969262,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="531">
+            <name>塩田さくら橋</name>
+            <description>塩田さくら橋, もみじ橋, Chuo Ward, Sagamihara, Tanashioda 2-chome 252-0245, Japan</description>
+            <Point id="530">
+                <coordinates>139.3534936,35.535474499692604,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="533">
+            <name>向得寺</name>
+            <description>向得寺, あじさい橋, Chuo Ward, Sagamihara, Tanashioda 3-chome 252-0245, Japan</description>
+            <Point id="532">
+                <coordinates>139.35522660000004,35.53261929969236,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="535">
+            <name>向得寺</name>
+            <description>向得寺, あじさい橋, Chuo Ward, Sagamihara, Tanashioda 3-chome 252-0245, Japan</description>
+            <Point id="534">
+                <coordinates>139.35552079999997,35.532235099692336,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="537">
+            <name>塩田</name>
+            <description>塩田, もみじ橋, Chuo Ward, Sagamihara, Tanashioda 2-chome 252-0245, Japan</description>
+            <Point id="536">
+                <coordinates>139.3531076,35.534330799692505,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="539">
+            <name>塩田</name>
+            <description>塩田, 鍛冶谷相模原線, Chuo Ward, Sagamihara, Tanashioda 3-chome 252-0245, Japan</description>
+            <Point id="538">
+                <coordinates>139.35283939999997,35.53445279969251,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="541">
+            <name>田名塩田団地前</name>
+            <description>田名塩田団地前, 鍛冶谷相模原線, Chuo Ward, Sagamihara, Tanashioda 3-chome 252-0245, Japan</description>
+            <Point id="540">
+                <coordinates>139.3523129,35.532872499692374,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="543">
+            <name>田名塩田団地前</name>
+            <description>田名塩田団地前, 鍛冶谷相模原線, Chuo Ward, Sagamihara, Tanashioda 3-chome 252-0245, Japan</description>
+            <Point id="542">
+                <coordinates>139.35169679999998,35.53332209969241,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="545">
+            <name>田名向原遺跡</name>
+            <description>田名向原遺跡, 鍛冶谷相模原線, Chuo Ward, Sagamihara, 252-0245, Japan</description>
+            <Point id="544">
+                <coordinates>139.3562913,35.529936999692126,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="547">
+            <name>田名向原遺跡</name>
+            <description>田名向原遺跡, 鍛冶谷相模原線, Chuo Ward, Sagamihara, 252-0245, Japan</description>
+            <Point id="546">
+                <coordinates>139.3562834,35.52980349969212,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="549">
+            <name>天満宮入口</name>
+            <description>天満宮入口, 厚木城山線, Minami Ward, Sagamihara, Tanashioda 1-chome 252-0336, Japan</description>
+            <Point id="548">
+                <coordinates>139.3654519,35.53125969969225,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="551">
+            <name>天満宮入口</name>
+            <description>天満宮入口, 厚木城山線, Minami Ward, Sagamihara, Tanashioda 1-chome 252-0336, Japan</description>
+            <Point id="550">
+                <coordinates>139.36548409999997,35.5308275996922,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="553">
+            <name>当麻市場</name>
+            <description>当麻市場, 厚木城山線, Minami Ward, Sagamihara, Taima 252-0336, Japan</description>
+            <Point id="552">
+                <coordinates>139.36508349999997,35.52893419969204,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="555">
+            <name>当麻市場</name>
+            <description>当麻市場, 厚木城山線, Minami Ward, Sagamihara, Taima 252-0336, Japan</description>
+            <Point id="554">
+                <coordinates>139.3652025,35.52865219969201,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="557">
+            <name>夢の丘小学校入口</name>
+            <description>夢の丘小学校入口, 原当麻陸橋, Minami Ward, Sagamihara, 252-0336, Japan</description>
+            <Point id="556">
+                <coordinates>139.3690614,35.5317898996923,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="559">
+            <name>夢の丘小学校入口</name>
+            <description>夢の丘小学校入口, 原当麻陸橋, Minami Ward, Sagamihara, 252-0336, Japan</description>
+            <Point id="558">
+                <coordinates>139.3696456,35.53214349969231,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="561">
+            <name>番田</name>
+            <description>Banda, 相模原茅ヶ崎線, Chuo Ward, Sagamihara, Kamimizo 252-0336, Japan</description>
+            <Point id="560">
+                <coordinates>139.3629797,35.54538889969346,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="563">
+            <name>田名ホーム前</name>
+            <description>田名ホーム前, 鍛冶谷相模原線, Chuo Ward, Sagamihara, Tanashioda 3-chome 252-0245, Japan</description>
+            <Point id="562">
+                <coordinates>139.3472545,35.53667449969271,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="565">
+            <name>田名ホーム前</name>
+            <description>田名ホーム前, 鍛冶谷相模原線, Chuo Ward, Sagamihara, Tanashioda 3-chome 252-0245, Japan</description>
+            <Point id="564">
+                <coordinates>139.3466427,35.53683629969271,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="567">
+            <name>下当麻</name>
+            <description>下当麻, 相模原町田線, Minami Ward, Sagamihara, Taima 252-0336, Japan</description>
+            <Point id="566">
+                <coordinates>139.3647475,35.52568689969176,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="569">
+            <name>下当麻</name>
+            <description>下当麻, 相模原町田線, Minami Ward, Sagamihara, Taima 252-0336, Japan</description>
+            <Point id="568">
+                <coordinates>139.36491899999996,35.52563559969176,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="571">
+            <name>望地</name>
+            <description>望地, 鍛冶谷相模原線, Chuo Ward, Sagamihara, Tanashioda 3-chome 252-0245, Japan</description>
+            <Point id="570">
+                <coordinates>139.34438429999997,35.53862179969288,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="573">
+            <name>望地</name>
+            <description>望地, 鍛冶谷相模原線, Chuo Ward, Sagamihara, Tanashioda 3-chome 252-0245, Japan</description>
+            <Point id="572">
+                <coordinates>139.34442259999997,35.53881319969289,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="575">
+            <name>下六倉</name>
+            <description>下六倉, Ken-O Expressway, Sumida, Aikawa, Kasugadai 3-chome 243-0302, Japan</description>
+            <Point id="574">
+                <coordinates>139.3485197,35.527516899691925,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="577">
+            <name>六倉坂</name>
+            <description>六倉坂, 太井上依知線, Aikawa, 252-0245, Japan</description>
+            <Point id="576">
+                <coordinates>139.3456583,35.529572199692105,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="579">
+            <name>上溝新開</name>
+            <description>上溝新開, 古山橋, Minami Ward, Sagamihara, 252-0336, Japan</description>
+            <Point id="578">
+                <coordinates>139.3750573,35.54175129969314,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="581">
+            <name>上溝新開</name>
+            <description>上溝新開, 古山橋, Minami Ward, Sagamihara, 252-0336, Japan</description>
+            <Point id="580">
+                <coordinates>139.37522899999996,35.541492799693124,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="583">
+            <name>七曲り下</name>
+            <description>七曲り下, 古山橋, Minami Ward, Sagamihara, 252-0336, Japan</description>
+            <Point id="582">
+                <coordinates>139.37238980000004,35.54540879969344,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="585">
+            <name>昭和橋</name>
+            <description>昭和橋, 相模原町田線, Minami Ward, Sagamihara, Taima 252-0336, Japan</description>
+            <Point id="584">
+                <coordinates>139.36629109999998,35.52342499969158,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="587">
+            <name>七曲り下</name>
+            <description>七曲り下, 古山橋, Minami Ward, Sagamihara, 252-0336, Japan</description>
+            <Point id="586">
+                <coordinates>139.3724325,35.545491799693465,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="589">
+            <name>弁天入口</name>
+            <description>弁天入口, 鍛冶谷相模原線, Chuo Ward, Sagamihara, Tanashioda 3-chome 252-0245, Japan</description>
+            <Point id="588">
+                <coordinates>139.3425612,35.54054619969304,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="591">
+            <name>古山三谷</name>
+            <description>古山三谷, 古山橋, Minami Ward, Sagamihara, 252-0336, Japan</description>
+            <Point id="590">
+                <coordinates>139.3759679,35.53996349969299,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="593">
+            <name>虹吹</name>
+            <description>虹吹, 丸崎橋, Chuo Ward, Sagamihara, Yokodai 1-chome 252-0226, Japan</description>
+            <Point id="592">
+                <coordinates>139.3705576,35.547145699693615,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="595">
+            <name>虹吹</name>
+            <description>虹吹, 丸崎橋, Chuo Ward, Sagamihara, Yokodai 1-chome 252-0226, Japan</description>
+            <Point id="594">
+                <coordinates>139.3708235,35.547037499693594,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="597">
+            <name>弁天入口</name>
+            <description>弁天入口, 鍛冶谷相模原線, Chuo Ward, Sagamihara, Tanashioda 3-chome 252-0245, Japan</description>
+            <Point id="596">
+                <coordinates>139.3423251,35.540502499693034,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="599">
+            <name>古山三谷</name>
+            <description>古山三谷, 古山橋, Minami Ward, Sagamihara, 252-0336, Japan</description>
+            <Point id="598">
+                <coordinates>139.3759006,35.54075379969305,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="601">
+            <name>六倉坂上</name>
+            <description>六倉坂上, Ken-O Expressway, Sumida, Aikawa, Kasugadai 3-chome 243-0302, Japan</description>
+            <Point id="600">
+                <coordinates>139.3466301,35.526208599691806,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="603">
+            <name>長坂</name>
+            <description>長坂, 東外通り, Atsugi, 243-0801, Japan</description>
+            <Point id="602">
+                <coordinates>139.351674,35.52327039969157,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="605">
+            <name>昭和橋</name>
+            <description>昭和橋, 相模原町田線, Minami Ward, Sagamihara, Taima 252-0336, Japan</description>
+            <Point id="604">
+                <coordinates>139.3663576,35.52310309969155,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="607">
+            <name>田島</name>
+            <description>田島, 丸崎橋, Chuo Ward, Sagamihara, Yokodai 1-chome 252-0226, Japan</description>
+            <Point id="606">
+                <coordinates>139.36853819999996,35.548828499693755,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="609">
+            <name>田島</name>
+            <description>田島, 丸崎橋, Chuo Ward, Sagamihara, Yokodai 1-chome 252-0226, Japan</description>
+            <Point id="608">
+                <coordinates>139.36875279999998,35.548795799693735,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="611">
+            <name>原当麻</name>
+            <description>Harataima, 下中丸橋, Minami Ward, Sagamihara, Shimomizo 252-0335, Japan</description>
+            <Point id="610">
+                <coordinates>139.3751369,35.529237399692086,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="613">
+            <name>原当麻駅</name>
+            <description>原当麻駅, 下中丸橋, Minami Ward, Sagamihara, Shimomizo 252-0335, Japan</description>
+            <Point id="612">
+                <coordinates>139.37528999999998,35.5294089996921,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="615">
+            <name>原当麻駅</name>
+            <description>原当麻駅, 下中丸橋, Minami Ward, Sagamihara, Shimomizo 252-0335, Japan</description>
+            <Point id="614">
+                <coordinates>139.37545600000004,35.529447999692096,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="617">
+            <name>児童遊園地前</name>
+            <description>児童遊園地前, Ken-O Expressway, Sumida, Aikawa, Kasugadai 3-chome 243-0302, Japan</description>
+            <Point id="616">
+                <coordinates>139.3472055,35.524702799691696,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="619">
+            <name>下古山</name>
+            <description>下古山, 下原やえざくら通り, Minami Ward, Sagamihara, Shimomizo 252-8538, Japan</description>
+            <Point id="618">
+                <coordinates>139.37762819999998,35.538392099692864,0.0</coordinates>
+            </Point>
+        </Placemark>
+    </Document>
+</kml>
