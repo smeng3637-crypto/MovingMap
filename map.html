@@ -1,134 +1,71 @@
 <!DOCTYPE html>
 <html lang="ja">
 <head>
-<meta charset="UTF-8">
-<title>通勤圏マップ</title>
-
+<meta charset="utf-8">
+<title>MovingMap</title>
 <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css">
-<script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
-
 <style>
-html,body,#map{
-    height:100%;
-    margin:0;
-}
+html,body,#map{height:100%;margin:0}
 </style>
-
 </head>
-
 <body>
-
 <div id="map"></div>
-
+<script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
 <script>
+const map=L.map('map').setView([35.5363473,139.3591533],11);
 
-const map = L.map("map");
+L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png',{
+ maxZoom:19,
+ attribution:'© OpenStreetMap'
+}).addTo(map);
 
-L.tileLayer(
-    "https://cyberjapandata.gsi.go.jp/xyz/std/{z}/{x}/{y}.png",
-    {
-        attribution: "© 国土地理院",
-        maxZoom: 18
-    }
-).addTo(map);
+const layerControl=L.control.layers(null,null).addTo(map);
 
-//=====================
-// 会社
-//=====================
+function addIsochrone(file,name,color){
+ fetch(file).then(r=>r.json()).then(data=>{
+   const layer=L.geoJSON(data,{
+     style:{color:color,fillColor:color,fillOpacity:0.18,weight:2}
+   });
+   layer.addTo(map);
+   layerControl.addOverlay(layer,name);
+   if(name==="30分圏"){ map.fitBounds(layer.getBounds());}
+ });
+}
 
-const company = [35.5363473,139.3591533];
+function addCsvLayer(file,name,opts){
+ fetch(file).then(r=>r.text()).then(text=>{
+   const layer=L.layerGroup();
+   const rows=text.trim().split(/\r?\n/).slice(1);
+   rows.forEach(row=>{
+      const c=row.split(",");
+      if(c.length<5)return;
+      const title=c[0];
+      const lat=parseFloat(c[3]);
+      const lon=parseFloat(c[4]);
+      if(isNaN(lat)||isNaN(lon))return;
+      L.circleMarker([lat,lon],{
+        radius:opts.radius||6,
+        color:opts.color||"red",
+        fillColor:opts.fillColor||opts.color||"red",
+        fillOpacity:1
+      }).bindPopup((opts.icon||"📍")+" "+title).addTo(layer);
+   });
+   layer.addTo(map);
+   layerControl.addOverlay(layer,name);
+ });
+}
 
-L.marker(company)
-.addTo(map)
-.bindPopup("会社");
+addIsochrone("10min.geojson","10分圏","green");
+addIsochrone("20min.geojson","20分圏","orange");
+addIsochrone("30min.geojson","30分圏","red");
+addIsochrone("40min.geojson","40分圏","purple");
 
-//=====================
-// 10分圏
-//=====================
-
-fetch("10min.geojson")
-.then(r=>r.json())
-.then(data=>{
-
-    var area10=L.geoJSON(data,{
-        style:{
-            color:"green",
-            fillColor:"green",
-            fillOpacity:0.35,
-            weight:2
-        }
-    }).addTo(map);
-
-    map.fitBounds(area10.getBounds());
-
-});
-
-//=====================
-//20分圏
-//=====================
-
-fetch("20min.geojson")
-.then(r=>r.json())
-.then(data=>{
-
-    L.geoJSON(data,{
-        style:{
-            color:"orange",
-            fillColor:"orange",
-            fillOpacity:0.25,
-            weight:2
-        }
-    }).addTo(map);
-
-});
-
-//=====================
-//30分圏
-//=====================
-
-fetch("30min.geojson")
-.then(r=>r.json())
-.then(data=>{
-
-    L.geoJSON(data,{
-        style:{
-            color:"red",
-            fillColor:"red",
-            fillOpacity:0.18,
-            weight:2
-        }
-    }).addTo(map);
-
-});
-fetch("stations.csv")
-.then(r => r.text())
-.then(text => {
-
-    const rows = text.split("\n").slice(1);
-
-    rows.forEach(row => {
-
-        if(!row.trim()) return;
-
-        const cols = row.split(",");
-
-        const name = cols[0];
-        const lat = parseFloat(cols[3]);
-        const lon = parseFloat(cols[4]);
-
-        L.circleMarker([lat, lon],{
-            radius:8,
-            color:"red",
-            fillColor:"yellow",
-            fillOpacity:1
-        })
-        .bindPopup("🚉 "+name)
-        .addTo(map);
-
-    });
-
+addCsvLayer("stations.csv","駅",{
+ icon:"🚉",
+ color:"red",
+ fillColor:"yellow",
+ radius:8
 });
 </script>
-
 </body>
 </html>
